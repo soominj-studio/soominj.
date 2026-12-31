@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#09090a">
+<title>NULL — soominj.</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="booting">
+<section id="boot" class="boot" role="dialog" aria-modal="true" aria-labelledby="boot-title">
+  <header class="boot-header"><span class="wordmark">soominj<span>.</span></span><span class="mono">COLLECTION 001</span></header>
+  <div class="boot-content">
+    <div class="boot-log" aria-label="System status">
+      <div class="boot-line"><span>runtime.status</span> = <span class="boot-value">"operational"</span>;</div>
+      <div class="boot-line"><span>emotions.unhandled</span> = <span class="boot-value">7</span>;</div>
+    </div>
+    <h1 id="boot-title">null<span>.</span></h1>
+    <p class="boot-subtitle">A Collection of Unhandled Emotions</p>
+    <div class="boot-actions">
+      <button id="boot-enter" class="boot-execute" aria-label="Execute null — enter with sound"><span>execute(null);</span><span aria-hidden="true">↗</span></button>
+      <button id="boot-silent" class="boot-silent">Enter without sound</button>
+    </div>
+  </div>
+  <footer class="boot-footer"><span>Sound by nulliye</span><span>7 tracks / 19:04</span></footer>
+</section>
+<main id="exhibition" inert>
+<header class="masthead">
+  <a class="wordmark" href="#exhibition" aria-label="soominj.">soominj<span>.</span></a>
+  <div class="mastcenter"><span class="mono">COLLECTION 001</span><span class="middle-dot">·</span><span>Computational poetry</span></div>
+  <button id="archiveToggle" class="quiet mobile-only" aria-expanded="false" aria-controls="archive">Track index <span>＋</span></button>
+  <button id="aboutToggle" class="quiet" aria-expanded="false" aria-controls="about">About <span>↗</span></button>
+</header>
+<section class="stage" id="stage" aria-label="Interactive particle artwork">
+  <canvas id="universe" aria-label="A field of particles that takes on a different shape with each track."></canvas>
+  <div class="stage-meta mono"><span id="specimen">SPECIMEN 001</span><span class="stage-dot"></span><span id="state-label">SYSTEM / RUNNING</span></div>
+  <div class="hero">
+    <p class="kicker mono" id="edition">NULL — A COLLECTION OF UNHANDLED EMOTIONS</p>
+    <h1 id="trackTitle">null<span>.</span></h1>
+    <p id="metaphor" class="mono">MEMORY LEAK</p>
+    <p id="trackQuote" class="quote source-poem">while (running) {
+  matter += input;
+  absence += input;
+  value = null;
+}</p>
+  </div>
+  <div class="annotation mono"><span class="annotation-line"></span><span id="figure">FIG. 01 / THE ACCUMULATION PARADOX</span></div>
+  <div class="stage-bottom"><span class="hint" id="hint">Move through the particles to leave a trace.</span><div class="stage-tabs" role="group" aria-label="Track details"><button class="quiet mono" id="consoleToggle" aria-expanded="false" aria-controls="console">[ source ]</button><button class="quiet mono" id="lyricsToggle" aria-expanded="false" aria-controls="lyrics">[ lyrics ]</button></div></div>
+  <div class="end-message" id="ending" hidden>
+    <pre class="residual-code" aria-label="Playback ended. Existence continues.">playback.ended = <span>true</span>;
+existence.ended = <span>false</span>;</pre>
+    <div class="residual-actions"><button id="residual-replay" class="quiet mono">[ replay ]</button><button id="residual-return" class="quiet mono">[ track index ]</button></div>
+  </div>
+</section>
+<aside id="archive" class="archive">
+  <div class="archive-header"><h2>Track index</h2><span class="mono">07 / 19:04</span></div>
+  <nav id="tracks" aria-label="Album tracks"></nav>
+  <div class="archive-footer">
+    <p class="album-credit"><span class="mono">SOUND</span><br>nulliye</p>
+    <p class="mono live"><span></span> SYSTEM OPERATIONAL</p>
+  </div>
+</aside>
+<footer class="transport" aria-label="Audio playback">
+  <div class="now">
+    <span class="mono" id="nowNumber">01 / 07</span>
+    <div id="nowTrack">null</div>
+  </div>
+  <div class="playback">
+    <div class="controls">
+      <button id="prev" class="icon-btn" aria-label="Previous track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14M18 5l-10 7 10 7z"/></svg></button>
+      <button id="play" class="play-btn" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="playGlyph" d="M9 5l11 7-11 7z"/></svg></button>
+      <button id="next" class="icon-btn" aria-label="Next track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 5v14M6 5l10 7-10 7z"/></svg></button>
+    </div>
+    <div class="timeline"><span id="elapsed" class="mono">0:00</span><input id="seek" type="range" min="0" max="172.2" step=".1" value="0" aria-label="Seek"><span id="duration" class="mono">2:52</span></div>
+  </div>
+  <div class="tools"><button id="motion" class="quiet mono" aria-pressed="false" title="Reduce motion">MOTION / ON</button><button id="save" class="quiet mono" title="Save the current particle state as artwork">CAPTURE ↗</button></div>
+</footer>
+<div id="announcement" aria-live="polite" class="sr-only"></div>
+<section id="console" class="overlay console" aria-labelledby="source-title" hidden>
+  <div class="overlay-top source-top"><strong class="mono">SOURCE / <span id="source-number">001</span></strong><button class="quiet" id="consoleClose" aria-label="Close source">×</button></div>
+  <div class="source-body" id="source-body">
+    <h2 id="source-title">null</h2>
+    <p id="consoleCodeName" class="mono source-metaphor">MEMORY LEAK</p>
+    <pre id="code"></pre>
+    <div class="source-section">
+      <div class="source-heading"><h3 id="meaning-label">Definition</h3><div class="source-language" role="group" aria-label="Definition language"><button id="source-en" aria-pressed="true" lang="en">EN</button><button id="source-ko" aria-pressed="false" lang="ko">KO</button></div></div>
+      <p id="source-meaning" class="source-meaning"></p>
+    </div>
+  </div>
+</section>
+<section id="lyrics" class="overlay console lyrics-panel" aria-labelledby="lyrics-title" hidden>
+  <div class="overlay-top source-top"><strong class="mono">LYRICS / <span id="lyrics-number">001</span></strong><button class="quiet" id="lyricsClose" aria-label="Close lyrics">×</button></div>
+  <div class="source-body lyrics-body" id="lyrics-body">
+    <h2 id="lyrics-title">null</h2>
+    <div id="lyrics-text"></div>
+  </div>
+</section>
+<div id="about" class="overlay about" hidden>
+  <div class="overlay-top"><strong class="mono">COLLECTION 001</strong><button class="quiet" id="aboutClose" aria-label="Close about">×</button></div>
+  <h2>NULL</h2><p class="quote">A Collection of Unhandled Emotions</p>
+  <p>I kept going. Learning, building, taking on more. Somewhere along the way, the things I never stopped to feel began to pile up.</p>
+  <p>Seven tracks share a single particle field. The rules change with every song, but the matter carries its history from one to the next.</p>
+  <p class="statement">Nothing crashed.<br>Everything kept running.<br>The value just dropped to null.</p>
+  <p class="mono">Music by nulliye / Concept & direction by soominj.</p>
+  <a href="https://suno.com/s/3TF01cHSBzCAEEpt" target="_blank" rel="noopener">Listen on Suno ↗</a>
+</div>
+<audio id="audio" preload="metadata"></audio>
+</main>
+<script src="tracks.js"></script>
+<script src="source-definitions.js"></script>
+<script src="lyrics.js"></script>
+<script src="audio-profile.js"></script>
+<script src="universe.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
