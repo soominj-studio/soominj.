@@ -8,6 +8,6 @@ Personal portfolio and independent creative studio exploring technology, design,
 
 An interactive music and visual project exploring a collection of unhandled emotions.
 
-[View the live experience](https://soominj-null-universe.vhgbdn4ynf.chatgpt.site/)
+[Launch the experience](https://soominj-studio.github.io/soominj./null/)
 
-The live experience is currently hosted on ChatGPT Sites.
+The interactive experience is hosted on GitHub Pages.
